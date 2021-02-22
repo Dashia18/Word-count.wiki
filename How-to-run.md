@@ -2,7 +2,7 @@
 
 0. Compile a JAR for application through Inteliji Idea
 * build with SBT
-* create configuration Template>SBT tast> name:Package Spark Project> Tasks:package
+* create configuration> Template>SBT task> name:Package Spark Project> Tasks:package
 * run
 1. Run master in Standalone mode
 spark-class org.apache.spark.deploy.master.Master
