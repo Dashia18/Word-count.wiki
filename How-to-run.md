@@ -17,4 +17,4 @@
 `spark-class org.apache.spark.deploy.worker.Worker --cores 2 --memory 2g spark://***.***.**.***:7077`
 
 4. Submit Spark Driver
-`spark-submit --master spark://***.***.**.***:7077 --deploy-mode cluster --class com.epam.sample.spark.WordCount C:\...\...\...\spark\HelloSpark\target\scala-2.11\hellospark_2.11-0.1.jar C:\...\...\...\spark\data\far_away.txt C:\...\...\...\spark\data\far_away.stat`
+`spark-submit --master spark://***.***.**.***:7077 --deploy-mode cluster --class com.epam.sample.spark.WordCount C:\...\...\...\spark\HelloSpark\target\scala-2.11\worldcount_2.11-0.1.jar C:\...\...\...\spark\data\far_away.txt C:\...\...\...\spark\data\far_away.stat`
